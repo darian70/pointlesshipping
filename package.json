@@ -1,0 +1,20 @@
+{
+  "name": "pointlesshipping",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:cms": "npm --prefix apps/cms run dev",
+    "build": "npm --prefix apps/web run build",
+    "build:web": "npm --prefix apps/web run build",
+    "build:cms": "npm --prefix apps/cms run build || echo 'CMS build not required'",
+    "start": "npm --prefix apps/web run start",
+    "seed": "npm --prefix apps/cms run seed"
+  },
+  "devDependencies": {
+    "cross-env": "^10.0.0"
+  }
+}

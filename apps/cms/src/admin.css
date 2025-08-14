@@ -1,0 +1,18 @@
+/* Minimal theming for Payload Admin */
+:root {
+  --theme-bg: #0f172a;
+  --theme-accent: #ff4d4f;
+}
+
+body .nav {
+  background: var(--theme-bg);
+}
+
+body .nav__brand {
+  color: #fff;
+}
+
+body .btn--primary {
+  background: var(--theme-accent);
+  border-color: var(--theme-accent);
+}
